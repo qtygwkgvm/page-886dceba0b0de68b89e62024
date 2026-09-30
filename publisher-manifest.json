@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "4adf32438052cb57c3cddf07",
+  "owner": "qtygwkgvm",
+  "repo": "page-886dceba0b0de68b89e62024",
+  "title": "龙猫云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "886dceba0b0de68b89e62024",
+      "a": "龙猫云",
+      "b": "",
+      "entity": "龙猫云",
+      "brand": "龙猫云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "7680da9c62b37dff07c23fb9ae66bb9ea39f4c053e9cf4773b7eea923a1e3326",
+      "content": {
+        "keyword1": "龙猫云",
+        "keyword2": "",
+        "primary_entity": "龙猫云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "龙猫云官网介绍机场订阅与 VPN 加速器的选择路径、使用场景、操作步骤和客户端下载入口，并集中解答导入、设备与流量等常见问题。",
+          "AI_DESCRIPTION": "龙猫云官网介绍机场订阅与 VPN 加速器的选择路径、使用场景、操作步骤和客户端下载入口，并集中解答导入、设备与流量等常见问题。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>html,body{margin:0;padding:0;background:#FFF8F5;color:#2C2420;font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",sans-serif;font-size:17px;line-height:1.75}*{box-sizing:border-box}a{color:#C45C48;text-decoration:none}a:focus{outline:2px solid #C45C48;outline-offset:2px}header{background:#FFFDFB;border-bottom:1px solid #F0D9D1;padding:14px 18px;position:sticky;top:0}header nav{max-width:1080px;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}header .mark{font-weight:700;color:#C45C48;margin-right:8px}header nav a{color:#4A3F3A;font-size:15px}main{max-width:1080px;margin:0 auto;padding:12px 18px 64px}h1{font-size:34px;line-height:1.25;margin:28px 0 12px;color:#2C2420}h2{font-size:26px;line-height:1.3;margin:0 0 12px;color:#2C2420}h3{font-size:19px;line-height:1.35;margin:0 0 8px;color:#3A302C}p{margin:0 0 12px}.lead{font-size:18px;color:#5A4C46}.band{margin:28px 0;padding:22px 0;border-top:1px solid #F0D9D1}.stagger{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;margin:18px 0 8px}.stagger > *{flex:1 1 280px}.stagger.reverse{flex-direction:row-reverse}.panel{background:#FFFFFF;border:1px solid #F0D9D1;border-radius:14px;padding:22px 20px}.kicker{display:inline-block;color:#C45C48;font-size:13px;letter-spacing:0.08em;font-weight:700;margin-bottom:8px}.note{color:#6B5E58;font-size:15px}.steps{counter-reset:step;margin:0;padding:0;list-style:none}.steps li{position:relative;padding:12px 0 12px 48px;border-bottom:1px solid #F6E6E0}.steps li:last-child{border-bottom:0}.steps li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:12px;width:32px;height:32px;border-radius:50%;background:#C45C48;color:#FFF8F5;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;line-height:32px;text-align:center}.faq-wrap{background:#FFFFFF;border:1px solid #F0D9D1;border-radius:16px;padding:8px 6px 18px;margin-top:12px}details{border-bottom:1px solid #F6E6E0;padding:4px 14px 10px}details:last-child{border-bottom:0}summary{cursor:pointer;font-weight:700;padding:12px 0;color:#2C2420;font-size:17px}details p{color:#4A3F3A;padding-bottom:8px}.toc a{display:inline-block;margin:0 12px 8px 0}.mod{margin:20px 0}footer{max-width:1080px;margin:0 auto;padding:8px 18px 40px;color:#6B5E58;font-size:14px}footer nav{display:flex;flex-wrap:wrap;gap:10px 16px;margin-bottom:8px}@media (max-width:720px){h1{font-size:28px}h2{font-size:22px}header nav{gap:8px 12px}.stagger,.stagger.reverse{flex-direction:column}}</style><header><nav><span class=\"mark\">龙猫云</span><a href=\"#intro\">简介</a><a href=\"#scenes\">使用场景</a><a href=\"#guide\">操作说明</a><a href=\"#plans\">套餐</a><a href=\"#clients\">客户端</a><a href=\"#faq\">常见问题</a></nav></header><main><section id=\"intro\"><p class=\"kicker\">官网介绍</p><h1>龙猫云</h1><p class=\"lead\">龙猫云是面向机场订阅与网络加速需求整理的服务说明页，帮助你对照套餐、了解客户端下载入口，并按步骤完成导入与连接。</p><div class=\"stagger\"><div class=\"panel\"><h2>品牌简介</h2><p>龙猫云把「选套餐、取订阅、装客户端、再连接」拆成可阅读的路径，而不是一堆口号。页面只说明本站提供的套餐结构、常见使用方式和问答，便于你在动手前先看清流程。</p><p>若你需要的是稳定访问海外站点、查阅资料、观看已解锁的流媒体，或为游戏链路做加速准备，可以先浏览场景与操作说明，再进入套餐与客户端区域。</p></div><div class=\"panel\"><h3>本页能帮你确认什么</h3><p>你可以确认龙猫云官网在讲什么、套餐分区在哪里、客户端下载入口如何衔接，以及导入订阅时通常要经过哪些步骤。价格与权益以下方套餐模块为准，正文不重复套餐数字，避免各处说法不一致。</p><p class=\"note\">导航均为页内锚点，适合手机单手上下滑动查阅。没有额外评分、节点清单或未经验证的下载站声明。</p></div></div></section><section class=\"band\" id=\"scenes\"><h2>使用场景</h2><p>左右对照阅读：左边是需求，右边是建议关注的功能方向。具体额度、设备数与线路类型请以套餐模块为准。</p><div class=\"stagger\"><div><h3>跨境协作与资料查阅</h3><p>远程会议、文档协作、学术数据库或公开资料站点，往往需要一条可预期的加密通道。龙猫云的机场订阅适合把「连接」从反复找临时节点，改成一次导入、按需切换。</p></div><div class=\"panel\"><p class=\"note\">建议优先看设备同时在线数量是否覆盖电脑与手机，避免临时挤占。</p></div></div><div class=\"stagger reverse\"><div><h3>流媒体与内容平台</h3><p>不同套餐对流媒体解锁的表述不同，有的覆盖基础平台，有的强调原生解锁。观看前先在套餐说明里核对「解锁」相关条目，而不是假设所有线路表现一致。</p></div><div class=\"panel\"><p class=\"note\">播放卡顿时，优先更换节点或检查本地网络，而不是反复重装客户端。</p></div></div><div class=\"stagger\"><div><h3>游戏加速与低延迟链路</h3><p>旗舰方向套餐提到 IPLC 专线游戏加速优化。若你的重点是对延迟敏感的对局或更新下载，应把「游戏加速」相关权益作为选择依据，而不是只看流量总量。</p></div><div class=\"panel\"><p class=\"note\">游戏加速仍依赖本地宽带质量；订阅解决的是跨境路径，不是家宽本身。</p></div></div><div class=\"stagger reverse\"><div><h3>多设备与小团队共用</h3><p>个人、家庭与小团队对同时在线设备数、流量池和工单响应的需求不同。团队向套餐还涉及定制路由与专属服务沟通，适合把账号策略一次性规划清楚。</p></div><div class=\"panel\"><p class=\"note\">共用前先约定谁负责续费与订阅更新，减少链接过期造成的集体掉线。</p></div></div></section><section class=\"band\" id=\"guide\"><h2>操作说明</h2><p>下面按实际动手顺序排列。客户端安装包与商店入口由页面中的客户端模块提供，请勿从来路不明的网盘获取。</p><div class=\"stagger\"><ol class=\"steps panel\"><li><h3>对照套餐</h3><p>根据流量习惯、设备数量、是否需要流媒体解锁或游戏向线路，进入套餐区阅读权益列表。</p></li><li><h3>完成订阅</h3><p>下单后在用户中心复制订阅链接或二维码。链接相当于配置入口，不要公开发布。</p></li><li><h3>下载客户端</h3><p>打开本页「客户端下载」区域，按系统选择对应应用。只使用页面给出的入口。</p></li><li><h3>导入并连接</h3><p>在客户端选择订阅导入，等待节点列表刷新后，挑选一条线路连接。首次建议先访问一个普通网页确认通道可用。</p></li><li><h3>日常维护</h3><p>续费后若无法更新节点，先在客户端手动更新订阅；仍异常再走工单。卸载重装通常不是第一步。</p></li></ol><div><h3>导入时常见卡点</h3><p>复制订阅时不要带上空格或换行；部分客户端需要选择「Clash / 通用订阅」等格式，名称以你所用应用的说明为准。</p><p>系统代理与 TUN 模式不要同时胡乱叠加。浏览器打不开时，先看系统时间是否准确，再检查是否误开了仅规则分流导致目标站点未走代理。</p><p class=\"note\">龙猫云不在正文提供第三方破解版或修改包。官方下载以客户端模块中的链接为准。</p></div></div></section><section class=\"band\" id=\"plans\"><h2>套餐与机场订阅</h2><p>以下为当前可购买方案。月付与年付价格、流量、设备数及线路说明均以模块原文为准，请勿与口头转述混用。</p><div class=\"mod\">{{PLANS_HTML}}</div><p class=\"note\">选择套餐时把「每月流量、同时在线设备、流媒体解锁范围、是否含游戏向专线、支持渠道」五件事一起看，比单独比较单价更不容易买错。</p></section><section class=\"band\" id=\"clients\"><h2>客户端下载</h2><p>龙猫云的加速器客户端需与机场订阅配合使用：先安装再导入。下方入口由系统统一注入，覆盖常见桌面与移动端获取方式。</p><div class=\"mod\">{{CLIENTS_HTML}}</div><div class=\"stagger\"><div class=\"panel\"><h3>安装后建议立刻做的三件事</h3><p>允许客户端创建 VPN 配置或必要的网络权限；把订阅粘贴到指定输入框并更新；连接后用浏览器打开一个你平时打不开的站点做一次连通确认。</p></div><div class=\"panel\"><h3>多设备同步</h3><p>同一订阅可在额度允许的设备上导入。更换手机时，旧设备先断开或移除配置，以免占满在线名额。</p></div></div></section><section class=\"band\" id=\"faq\"><h2>常见问题</h2><p>这一区是本页的重点阅读位置。展开即可看到完整回答，适合在选套餐或安装客户端前先扫一遍。</p><p class=\"toc note\">快速跳转：<a href=\"#q1\">服务定位</a><a href=\"#q2\">如何开始</a><a href=\"#q3\">客户端</a><a href=\"#q4\">订阅导入</a><a href=\"#q5\">场景匹配</a><a href=\"#q6\">设备占用</a><a href=\"#q7\">流量理解</a></p><div class=\"faq-wrap\"><details id=\"q1\"><summary>龙猫云是什么？和普通 VPN、加速器有何不同？</summary><p>龙猫云以机场订阅的方式提供网络加速入口：你购买的是可导入客户端的配置，而不是一次性的临时节点。它同时覆盖资料访问、流媒体解锁方向和部分游戏加速需求。和「只给一个软件安装包、线路完全不可见」的打包 VPN 相比，订阅模式便于你在官方客户端或常用代理工具里自行切换。</p></details><details id=\"q2\"><summary>第一次使用龙猫云，最短路径是什么？</summary><p>先读套餐权益，确认流量和设备数够用，再完成订阅并复制链接；随后到本页客户端下载区安装对应系统应用，导入订阅后连接。若中途失败，按「权限是否授予 → 订阅是否完整粘贴 → 是否已更新节点」的顺序排查，不要跳过更新直接反复开关。</p></details><details id=\"q3\"><summary>客户端下载是否必须走龙猫云官网？</summary><p>是。请只使用本页客户端模块中的入口。搜索引擎或网盘里的同名安装包无法核验来源，既可能过期，也可能夹带无关软件。官网下载的目的是让订阅格式与客户端版本匹配，减少导入失败。</p></details><details id=\"q4\"><summary>机场订阅链接导入失败怎么办？</summary><p>检查链接是否被截断、是否多复制了说明文字；确认客户端选择的订阅类型与链接匹配；更新前保持网络可用。若刚续费，等待用户中心显示生效后再更新。仍失败时，把客户端名称、系统版本和报错原文留给支持渠道，比只说「连不上」更容易处理。</p></details><details id=\"q5\"><summary>我应该按哪些场景选套餐，而不是只看价格？</summary><p>以日常为主、偶尔看视频，基础方向通常足够；需要更完整的流媒体解锁、更多设备和游戏向专线时，再对照旗舰方向说明；小团队或设备很多、需要更高带宽节点与专人沟通时，再看团队方向。场景和权益对上了，价格才有比较意义。</p></details><details id=\"q6\"><summary>多台设备同时在线被拒绝，是订阅坏了吗？</summary><p>多数情况是同时在线数已满，而不是订阅失效。先在不用的电脑或手机上断开，再在新设备连接。长期不用的旧手机若仍挂着配置，也会占名额。各套餐允许的设备数量写在套餐模块里，正文不另列数字，以免和正式价格表冲突。</p></details><details id=\"q7\"><summary>流量用在什么地方，怎样减少无谓消耗？</summary><p>流量统计的是走加速通道的数据，系统更新、云盘同步、高清视频都会快速累积。不需要加速的应用可留在直连；看视频时主动选择清晰度；游戏更新尽量放到本地网络空闲时段并确认是否必须走代理。流量重置周期以套餐说明为准，用尽后应等待重置或按规则升级，而不是频繁更换不明订阅。</p></details></div></section></main><footer><nav><a href=\"#intro\">回到简介</a><a href=\"#plans\">套餐</a><a href=\"#clients\">官方下载</a><a href=\"#faq\">常见问题</a></nav><p>龙猫云官网页面仅提供套餐展示、客户端入口与使用说明。连接行为需遵守当地法律法规及目标网站条款。</p></footer>",
+          "hash": "abe9f14ea26f45e1dc5751aaaa311a42472de01e641e037f989ddea682d6051a",
+          "seo": {
+            "title": "龙猫云官网：机场订阅、VPN 加速器与客户端下载",
+            "keywords": "龙猫云,龙猫云官网,龙猫云机场,龙猫云VPN,机场订阅,网络加速,加速器,客户端下载,官方下载",
+            "description": "龙猫云官网介绍机场订阅与 VPN 加速器的选择路径、使用场景、操作步骤和客户端下载入口，并集中解答导入、设备与流量等常见问题。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--sakuracat-344t797ers6b.com",
+    "host": "a.xn--sakuracat-344t797ers6b.com",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "xn--sakuracat-344t797ers6b.com",
+      "url": "https://xn--sakuracat-344t797ers6b.com/",
+      "label": "黑子哥(HeiZiGe)",
+      "apex": "xn--sakuracat-344t797ers6b.com",
+      "kind": null,
+      "identity": "ravpnhu8u/page-36246a7a52bdcef492459378"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "3a10b61946cf45abf3b49cb89b2fe9abf7d256fc263631eeaa503d2efe476340",
+    "sitemap.xml": "7f9be1ac46ecaec87584af306fd50f34f05ce79dbade2c7e7763daee72eb6b09",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3efd45ea4981f92251d2568eb2511e0517d1f662c34d1e7ad4270eff935fa144",
+    "robots.txt": "36a26a37bfa59ac30560d5f3f31d15e6b2bc6ab8c0b92307ad6c08589cb6fcc5",
+    "0f40525c28f095d5a459cd4a3df98ff5.txt": "6e54f24e47b7a06a2cb5e2c7fedd542f321beef902469b295b5f6f691ae0d552"
+  },
+  "revision": "454f336256c62cca546a2fbf20ac67af28eb9d2e177bc56bed6e15dbd984dd95"
+}
